@@ -1,6 +1,6 @@
 # CrossMuse
 
-Experience music in a new way with **CrossMuse**, an open-source application that lets you locally stream crossfading clips from community playlists. You can search for and save/load custom playlists, configure settings to your heart's desire, and Crossmuse will handle downloading, processing, and playing crossfading clips of songs with no restrictions.
+Experience music in a new way with **CrossMuse**, an open-source application that lets you locally stream crossfading clips from community playlists.
 
 ---
 
@@ -19,19 +19,22 @@ Experience music in a new way with **CrossMuse**, an open-source application tha
 
 ## Overview
 
-CrossMuse is a Python application designed to transform how you listen to music. It downloads songs (using yt_dlp for accessing YouTube Music content), processes them into short, crossfaded clips, and plays them back. Playback begins once enough audio data has been pre-buffered, and song clips are processed efficiently in the background. A key feature is the integrated "Generate" tab, allowing you to directly search for, save, and load YouTube Music playlists within the application.
+CrossMuse is a Python application designed to provide a new way to enjoy music. You can directly search for, save, and load Youtube Music playlists within the app, configure playback settings like clip length, crossfade duration, shuffle and repeat, and Crossmuse will handle the rest. It uses ytmusicapi for playlist search and [yt_dlp](https://github.com/yt-dlp/yt-dlp) to download content, processing audio in the background for a seamless audio experience.
 
 ---
 
 ## Why CrossMuse?
 
-While many streaming services offer limited crossfade functionality, CrossMuse is built for those who want a more dynamic and DJ-style experience with their music. With the integrated playlist searching, accessing and enjoying seamless transitions between your favorite tracks is now simple. CrossMuse delivers a free and open-source solution that offers unique playback options beyond traditional streaming platforms.
+There are countless options for music playback, but not really any good options for just playing clips of each track. And while some apps like Spotify support crossfading between tracks, this is often limited or locked behind a paywall. Enter *Crossmuse*, a free and open-source solution for a unique customizable DJ-style music experience!
 
-- **Effortless Playlist Management:** Easily search for, save, and load YouTube Music playlists directly within the application using the "Generate" tab.
+Want 60-second clips of top 90's hits for a lively party? Or 15-second clips of film scores for a music-guessing game? Or maybe full length soothing lullabies but with extended 30-second crossfades between them? The possibilities are - well, maybe not _endless_, but certainly non-zero! 😄
+
+CrossMuse delivers a free and open-source solution with the following highlights:
+
+- **Playlist Management:** Easily search for, save, and load YouTube Music playlists directly within the application using the "Generate" tab.
 - **Seamless Transitions:** Experience smooth, DJ-style crossfades between songs without interruptions.
-- **Customizable Playback:** Configure clip length and crossfade duration to your preference.
-- **Repeat & Shuffle:** Enjoy options for playlist repeat and shuffle modes, including intelligent shuffling to avoid immediate repetitions. A repeat toggle is available in the GUI.
-- **Offline Playback (Cached):** Downloaded songs are cached locally for smoother playback.
+- **Customizable:** Configure settings like clip length and crossfade duration to customize your experience.
+- **Repeat & Shuffle:** Enjoy options for playlist repeat and shuffle modes, including intelligent shuffling to avoid immediate repetitions.
 - **Community-Driven:** Designed to be shared, contributed to, and improved upon by enthusiasts.
 
 ---
@@ -52,11 +55,11 @@ CrossMuse utilizes an MVC architecture with separate processes for core tasks:
 
 ## Usage Tips
 
-- **Playlist Management:** Use the "Generate" tab to easily find and load new playlists. Save your curated playlists for future listening.
-- **Repeat & Shuffle:** Experiment with the repeat and shuffle toggles to customize your listening experience.
+- **Playlist Management:** Enter a search term in the "Generate" tab and click on an option to see the track list; if this suits your fancy, click "Save Playlist", followed by "Load Playlist" if you want to start it right away. You can load any previously saved playlists (or the handful of provided sample playlists) by clicking the "Select Playlist" button in the Configure tab.
+- **Configuration:** Hop over to the "Configure" tab to specify desired clip length in seconds (enter "0" for full length songs) and crossfade duration (limited to half the clip length), and toggle your preference for repeat and shuffle. Can also load existing playlists here, or set advanced settings in the "Customize" tab.
+- **Playback**: Click Start once all is set for songs to start downloading and playing - this usually takes just a few seconds, but may take longer depending on your prefill buffer setting and the specific songs being accessed. Status messages at the bototm will keep you updated on progress, and you can Pause/Resume or Stop at any time (note that there is a brief delay after hitting Stop while everything properly shuts down and resets state for the next playback).
 - **Prefill Settings:** Lowering the prefill time can start playback sooner, but be cautious with very short clip lengths (e.g., 15 seconds or less) as it might lead to buffering.
-- **Crossfade Configuration:** Adjust the crossfade duration (up to half the clip length) to achieve smoother transitions.
-- **Resource Management:** CrossMuse uses separate processes and threads, so ensure your system has sufficient resources for optimal performance, especially with long playlists.
+- **Resource Management:** CrossMuse uses separate processes and threads, so ensure your system has sufficient resources for optimal performance, especially with long playlists (usually not an issue, but could be on certain configurations).
 
 ---
 
