@@ -19,7 +19,7 @@ Experience music in a new way with **CrossMuse**, an open-source application tha
 
 ## Overview
 
-CrossMuse is a Python application designed to provide a new way to enjoy music. You can directly search for, save, and load Youtube Music playlists within the app, configure playback settings like clip length, crossfade duration, shuffle and repeat, and Crossmuse will handle the rest. It uses ytmusicapi for playlist search and [yt_dlp](https://github.com/yt-dlp/yt-dlp) to download content, processing audio in the background for a seamless audio experience.
+CrossMuse is a Python application designed to provide a new way to enjoy music. You can directly search for, save, and load Youtube Music playlists within the app, configure playback settings like clip length, crossfade duration, shuffle and repeat, and Crossmuse will handle the rest. It uses [ytmusicapi](https://github.com/sigma67/ytmusicapi) for playlist search and [yt_dlp](https://github.com/yt-dlp/yt-dlp) to download content, processing audio in the background for a seamless audio experience.
 
 ---
 
